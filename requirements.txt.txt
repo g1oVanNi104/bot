@@ -1,0 +1,4 @@
+requests
+beautifulsoup4
+python-telegram-bot==22.6   # o la tua versione esatta
+schedule
